@@ -7,7 +7,7 @@ $$
 
 - 🌱 Learning Cohesive Homotopy Type Theory
 - 🤔 Researching Programming Languages Theory
-- 📝 Regularly write notes and blogs ([The Rabbit Hole](https://caimeo.space))
+- 📝 Regularly write notes and blogs ([The Rabbit Hole](https://caimeo.world))
 - 🔭 Working on **QuickCheck**, **Proof Assistant** and **MoonBit Toolchains**
 
 ### Languages and tools
